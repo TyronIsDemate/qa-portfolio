@@ -3,107 +3,142 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tyron Sarvida Demate — Software QA Tester</title>
-  <meta name="description" content="Portfolio of Tyron Sarvida Demate, Software QA Tester with 5+ years of experience in manual, automation, and mobile testing." />
+  <title>Tyron Sarvida Demate — Software QA Engineer</title>
+  <meta name="description" content="Portfolio of Tyron Sarvida Demate, Software QA Engineer with 5+ years of experience in manual, automation, and mobile testing." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <!-- ===== NAV ===== -->
   <header class="nav">
-    <a href="#top" class="nav__brand">Tyron Sarvida Demate</a>
+    <a href="#top" class="nav__brand"><span class="nav__bracket">&lt;</span>TSD<span class="nav__bracket"> /&gt;</span></a>
     <nav class="nav__links">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="#about"><span>01.</span> About</a>
+      <a href="#skills"><span>02.</span> Skills</a>
+      <a href="#experience"><span>03.</span> Experience</a>
+      <a href="#projects"><span>04.</span> Work</a>
+      <a href="#contact"><span>05.</span> Contact</a>
     </nav>
+    <a class="nav__resume" href="assets/resume.pdf" download>Résumé</a>
   </header>
 
   <!-- ===== HERO ===== -->
   <section id="top" class="hero">
-    <p class="hero__eyebrow">Software Quality Assurance Engineer</p>
-    <h1 class="hero__title">Hi, I'm Tyron Sarvida Demate.</h1>
-    <p class="hero__sub">
-      I break software before your users do. 5+ years ensuring quality across
-      web and mobile products through manual, automated, and exploratory testing.
-    </p>
-    <div class="hero__cta">
-      <a class="btn btn--primary" href="#projects">View My Work</a>
-      <a class="btn btn--ghost" href="assets/resume.pdf" download>Download Résumé</a>
+    <div class="hero__text">
+      <p class="hero__eyebrow">// Software Quality Assurance Engineer</p>
+      <h1 class="hero__title">Tyron Sarvida Demate</h1>
+      <p class="hero__role">I ensure software ships <span>reliable</span>, <span>tested</span>, and <span>production-ready</span>.</p>
+      <p class="hero__sub">
+        QA Engineer with 5+ years across the full software testing life cycle —
+        designing test strategies, building automated regression suites, and
+        driving defects to resolution on web and mobile products.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#projects">View My Work</a>
+        <a class="btn btn--ghost" href="#contact">Get In Touch</a>
+      </div>
     </div>
-    <ul class="hero__stats">
-      <li><strong>5+</strong><span>Years in QA</span></li>
-      <li><strong>1,000+</strong><span>Bugs reported</span></li>
-      <li><strong>3,000+</strong><span>Test cases authored</span></li>
-    </ul>
+
+    <!-- Terminal-style panel -->
+    <div class="terminal" aria-hidden="true">
+      <div class="terminal__bar">
+        <span class="dot dot--red"></span>
+        <span class="dot dot--amber"></span>
+        <span class="dot dot--green"></span>
+        <span class="terminal__title">qa-profile — bash</span>
+      </div>
+      <pre class="terminal__body"><span class="c-prompt">tyron@qa</span>:<span class="c-path">~</span>$ whoami
+<span class="c-out">Software QA Engineer · 5+ years</span>
+<span class="c-prompt">tyron@qa</span>:<span class="c-path">~</span>$ cat focus.json
+<span class="c-key">{</span>
+  <span class="c-key">"manual"</span>:    <span class="c-str">"functional · regression · UAT"</span>,
+  <span class="c-key">"automation"</span>:<span class="c-str">"Selenium · Cypress · Appium"</span>,
+  <span class="c-key">"mobile"</span>:    <span class="c-str">"iOS · Android · cross-browser"</span>,
+  <span class="c-key">"process"</span>:   <span class="c-str">"Agile · STLC · risk-based"</span>
+<span class="c-key">}</span>
+<span class="c-prompt">tyron@qa</span>:<span class="c-path">~</span>$ run tests <span class="cursor">▌</span></pre>
+    </div>
   </section>
+
+  <div class="metrics">
+    <div class="metric"><strong>5+</strong><span>Years in QA</span></div>
+    <div class="metric"><strong>1,000+</strong><span>Defects reported</span></div>
+    <div class="metric"><strong>3,000+</strong><span>Test cases authored</span></div>
+    <div class="metric"><strong>30%</strong><span>Defect-leak reduction</span></div>
+  </div>
 
   <!-- ===== ABOUT ===== -->
   <section id="about" class="section">
-    <h2 class="section__title">About Me</h2>
+    <h2 class="section__title"><span class="section__num">01.</span> About Me</h2>
     <div class="about">
       <p>
-        I'm a detail-driven QA Tester with 5+ years of experience safeguarding
-        product quality across the full SDLC. I specialize in designing thorough
-        test strategies, writing clear and reproducible bug reports, and building
-        automated regression suites that catch defects early.
+        I'm a detail-driven QA Engineer with 5+ years safeguarding product
+        quality across the full software testing life cycle. I specialize in
+        designing thorough test strategies, writing clear and reproducible defect
+        reports, and building automated regression suites that catch issues early.
       </p>
       <p>
-        I'm comfortable working in Agile/Scrum teams, collaborating closely with
-        developers, product owners, and designers to ship reliable software. I
-        care about the user experience as much as the code behind it.
-        <!-- TIP: Rewrite this in your own voice. Mention your domain (fintech,
-             healthcare, e-commerce, etc.) and what you're known for. -->
+        I work fluently in Agile/Scrum teams, partnering with developers, product
+        owners, and designers to ship dependable software. I care about the user
+        experience as much as the code behind it — and I treat quality as a shared
+        responsibility, not a final gate.
+        <!-- TIP: Rewrite in your own voice. Mention your domain (fintech,
+             healthcare, e-commerce) and what you're known for. -->
       </p>
     </div>
   </section>
 
   <!-- ===== SKILLS ===== -->
-  <section id="skills" class="section section--alt">
-    <h2 class="section__title">Skills &amp; Tools</h2>
+  <section id="skills" class="section">
+    <h2 class="section__title"><span class="section__num">02.</span> Skills &amp; Tools</h2>
     <div class="skills">
       <div class="skills__group">
-        <h3>Testing Types</h3>
-        <ul>
-          <li>Manual &amp; Functional Testing</li>
-          <li>Exploratory &amp; Ad-hoc Testing</li>
-          <li>Regression &amp; Smoke Testing</li>
-          <li>User Acceptance Testing (UAT)</li>
-          <li>Cross-browser &amp; Mobile Testing</li>
-          <li>Accessibility &amp; Usability Testing</li>
+        <h3><span class="skills__icon">▣</span> Testing Types</h3>
+        <ul class="tags">
+          <li>Manual &amp; Functional</li>
+          <li>Exploratory</li>
+          <li>Regression &amp; Smoke</li>
+          <li>UAT</li>
+          <li>Cross-browser</li>
+          <li>Mobile</li>
+          <li>Accessibility</li>
         </ul>
       </div>
       <div class="skills__group">
-        <h3>Automation</h3>
-        <ul>
+        <h3><span class="skills__icon">▤</span> Automation</h3>
+        <ul class="tags">
           <li>Selenium WebDriver</li>
-          <li>Cypress / Playwright</li>
-          <li>Appium (mobile)</li>
+          <li>Cypress</li>
+          <li>Playwright</li>
+          <li>Appium</li>
           <li>TestNG / JUnit</li>
           <li>Page Object Model</li>
-          <!-- Keep only the tools you actually use. Honesty matters in interviews. -->
+          <!-- Keep only tools you actually use — honesty matters in interviews. -->
         </ul>
       </div>
       <div class="skills__group">
-        <h3>Tools &amp; Tech</h3>
-        <ul>
-          <li>Jira / Azure DevOps</li>
-          <li>TestRail / Zephyr</li>
-          <li>Postman (API)</li>
+        <h3><span class="skills__icon">▥</span> Tools &amp; Tech</h3>
+        <ul class="tags">
+          <li>Jira</li>
+          <li>Azure DevOps</li>
+          <li>TestRail</li>
+          <li>Zephyr</li>
+          <li>Postman</li>
           <li>BrowserStack</li>
           <li>Git / GitHub</li>
-          <li>SQL (basic queries)</li>
-          <li>CI/CD (Jenkins / GitHub Actions)</li>
+          <li>SQL</li>
+          <li>Jenkins</li>
+          <li>GitHub Actions</li>
         </ul>
       </div>
       <div class="skills__group">
-        <h3>Process</h3>
-        <ul>
+        <h3><span class="skills__icon">▦</span> Process</h3>
+        <ul class="tags">
           <li>Agile / Scrum</li>
-          <li>Test Planning &amp; Strategy</li>
-          <li>Defect Lifecycle Management</li>
+          <li>Test Planning</li>
+          <li>Defect Lifecycle</li>
           <li>Risk-based Testing</li>
           <li>STLC / SDLC</li>
         </ul>
@@ -113,20 +148,20 @@
 
   <!-- ===== EXPERIENCE ===== -->
   <section id="experience" class="section">
-    <h2 class="section__title">Experience</h2>
+    <h2 class="section__title"><span class="section__num">03.</span> Experience</h2>
     <div class="timeline">
       <article class="timeline__item">
         <div class="timeline__meta">
           <span class="timeline__date">[Mon YYYY] – Present</span>
         </div>
         <div class="timeline__body">
-          <h3>QA Tester / QA Engineer</h3>
-          <p class="timeline__company">[Company Name] · [City, Country]</p>
+          <h3>QA Engineer <span class="timeline__company">@ [Company Name]</span></h3>
+          <p class="timeline__loc">[City, Country]</p>
           <ul>
             <li>Designed and executed [N]+ test cases across web and mobile, reducing production defects by [X]%.</li>
             <li>Built automated regression suites in [Selenium/Cypress], cutting regression cycle time from [X] to [Y] hours.</li>
-            <li>Logged and triaged 500+ defects in Jira, collaborating with devs to drive resolution.</li>
-            <!-- Use action verbs + numbers. Show IMPACT, not just duties. -->
+            <li>Logged and triaged 500+ defects in Jira, collaborating with developers to drive resolution.</li>
+            <!-- Action verbs + numbers. Show IMPACT, not duties. -->
           </ul>
         </div>
       </article>
@@ -135,11 +170,11 @@
           <span class="timeline__date">[Mon YYYY] – [Mon YYYY]</span>
         </div>
         <div class="timeline__body">
-          <h3>Junior QA Tester</h3>
-          <p class="timeline__company">[Company Name] · [City, Country]</p>
+          <h3>Junior QA Tester <span class="timeline__company">@ [Company Name]</span></h3>
+          <p class="timeline__loc">[City, Country]</p>
           <ul>
             <li>Performed manual functional, regression, and UAT testing for [product type].</li>
-            <li>Authored detailed, reproducible bug reports with logs, screenshots, and steps.</li>
+            <li>Authored detailed, reproducible defect reports with logs, screenshots, and steps.</li>
             <li>Participated in sprint planning, daily standups, and retrospectives.</li>
           </ul>
         </div>
@@ -148,39 +183,45 @@
   </section>
 
   <!-- ===== PROJECTS ===== -->
-  <section id="projects" class="section section--alt">
-    <h2 class="section__title">Featured Work &amp; Samples</h2>
+  <section id="projects" class="section">
+    <h2 class="section__title"><span class="section__num">04.</span> Featured Work &amp; Samples</h2>
     <p class="section__lead">
-      Sanitized samples that demonstrate how I think about quality. (Never include
-      confidential employer data — recreate examples with dummy products.)
+      Sanitized samples that demonstrate how I think about quality.
+      <strong>Never include confidential employer data</strong> — recreate examples with dummy products.
     </p>
     <div class="cards">
       <article class="card">
-        <h3>Test Plan &amp; Strategy Sample</h3>
+        <span class="card__tag">Documentation</span>
+        <h3>Test Plan &amp; Strategy</h3>
         <p>A full test plan for a sample e-commerce checkout flow: scope, approach, entry/exit criteria, and risk analysis.</p>
         <a class="card__link" href="#">View document →</a>
       </article>
       <article class="card">
+        <span class="card__tag">Test Design</span>
         <h3>Test Case Suite</h3>
         <p>50+ structured test cases (positive, negative, edge) for a login &amp; registration module, exported from TestRail.</p>
         <a class="card__link" href="#">View suite →</a>
       </article>
       <article class="card">
+        <span class="card__tag">Defects</span>
         <h3>Bug Report Showcase</h3>
-        <p>Example defect reports demonstrating clear repro steps, severity/priority, and supporting evidence.</p>
+        <p>Example defect reports demonstrating clear repro steps, severity/priority calls, and supporting evidence.</p>
         <a class="card__link" href="#">View samples →</a>
       </article>
       <article class="card">
+        <span class="card__tag">Automation</span>
         <h3>Automation Framework</h3>
-        <p>A small Selenium/Cypress framework using the Page Object Model, with a public GitHub repo.</p>
+        <p>A small Selenium/Cypress framework using the Page Object Model, with a public GitHub repository.</p>
         <a class="card__link" href="#">View repo →</a>
       </article>
       <article class="card">
+        <span class="card__tag">API</span>
         <h3>API Testing Collection</h3>
-        <p>A Postman collection testing a public REST API, covering status codes, schema, and edge cases.</p>
+        <p>A Postman collection testing a public REST API, covering status codes, schema validation, and edge cases.</p>
         <a class="card__link" href="#">View collection →</a>
       </article>
       <article class="card">
+        <span class="card__tag">Exploratory</span>
         <h3>Bug Hunt Write-up</h3>
         <p>An exploratory testing session on a public web app, documenting a charter, findings, and severity calls.</p>
         <a class="card__link" href="#">Read write-up →</a>
@@ -189,18 +230,23 @@
   </section>
 
   <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section">
-    <h2 class="section__title">Get In Touch</h2>
-    <p class="section__lead">Open to QA opportunities. Let's talk quality.</p>
+  <section id="contact" class="section section--contact">
+    <p class="section__num section__num--center">05. What's Next</p>
+    <h2 class="contact__title">Let's Talk Quality.</h2>
+    <p class="section__lead section__lead--center">
+      I'm open to QA opportunities. Whether you have a role in mind or just want to
+      connect, my inbox is always open.
+    </p>
+    <a class="btn btn--primary btn--lg" href="mailto:tyrondemate2001@gmail.com">Say Hello</a>
     <div class="contact">
-      <a class="contact__link" href="mailto:[YOUR EMAIL]">✉️ [YOUR EMAIL]</a>
-      <a class="contact__link" href="https://www.linkedin.com/in/[YOUR-LINKEDIN]" target="_blank" rel="noopener">in LinkedIn</a>
+      <a class="contact__link" href="mailto:tyrondemate2001@gmail.com">tyrondemate2001@gmail.com</a>
+      <a class="contact__link" href="https://www.linkedin.com/in/tyron-demate-b56775168" target="_blank" rel="noopener">LinkedIn</a>
       <a class="contact__link" href="https://github.com/TyronIsDemate" target="_blank" rel="noopener">GitHub</a>
     </div>
   </section>
 
   <footer class="footer">
-    <p>© <span id="year"></span> Tyron Sarvida Demate. Built with care &amp; tested thoroughly.</p>
+    <p>Designed &amp; built by Tyron Sarvida Demate · © <span id="year"></span> · Tested thoroughly ✓</p>
   </footer>
 
   <script>
