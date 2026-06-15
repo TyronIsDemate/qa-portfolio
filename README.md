@@ -1,10 +1,10 @@
-# [YOUR NAME] — Software QA Tester Portfolio
+# Tyron Sarvida Demate — Software QA Tester Portfolio
 
 A personal portfolio website showcasing 5+ years of experience in software
 quality assurance: manual & functional testing, test automation, and mobile /
 cross-browser testing.
 
-🔗 **Live site:** https://[YOUR-GITHUB].github.io/qa-portfolio/
+🔗 **Live site:** https://TyronIsDemate.github.io/qa-portfolio/
 
 ## What's inside
 - `index.html` — the single-page portfolio
