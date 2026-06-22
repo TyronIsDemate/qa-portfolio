@@ -1,3 +1,13 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
 # OS / editor cruft
 .DS_Store
 Thumbs.db
@@ -5,6 +15,3 @@ desktop.ini
 *~
 .vscode/
 .idea/
-
-# Keep this guide local if you prefer (uncomment to exclude):
-# GUIDE.md
